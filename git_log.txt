@@ -1,0 +1,3 @@
+* d2a1069 - Torjus Westhagen-Fladset, 47 seconds ago : Lagt til PDF av notebook
+* 56f6ef4 - Torjus Westhagen-Fladset, 9 minutes ago : Ryddet .gitignore og oppdatert notebook
+* f8302ac - Torjus Westhagen-Fladset, 19 minutes ago : Ferdig extra deliverable: sympy, FFT, filter og plott
